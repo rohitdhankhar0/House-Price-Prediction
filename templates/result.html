@@ -1,0 +1,75 @@
+{% extends "layout.html" %} {% block title %}Prediction Result{% endblock %} {% block content %}
+
+<section class="result-page">
+
+    <div class="result-container">
+
+        <div class="success-icon">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <h1>Prediction Successful</h1>
+
+        <p class="subtitle">
+            Our Machine Learning model has estimated the market value of your property.
+        </p>
+
+        <div class="price-box">
+
+            <h3>Estimated House Price</h3>
+
+            <h2>{{ prediction }}</h2>
+
+        </div>
+
+        <div class="result-info">
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-brain"></i>
+
+                <h4>Model</h4>
+
+                <p>Linear Regression</p>
+
+            </div>
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <h4>Accuracy</h4>
+
+                <p>64.95%</p>
+
+            </div>
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-database"></i>
+
+                <h4>Dataset</h4>
+
+                <p>Housing.csv</p>
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <a href="/" class="btn-primary">
+                Predict Another House
+            </a>
+
+            <a href="/about" class="btn-secondary">
+                About Project
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

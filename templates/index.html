@@ -1,0 +1,135 @@
+{% extends "layout.html" %} {% block title %}HousePredict AI{% endblock %} {% block content %}
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <div class="badge">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>&nbsp; AI Powered Prediction
+        </div>
+
+        <h1>
+            Predict House Prices
+            <br> with <span>Machine Learning</span>
+        </h1>
+
+        <p>
+            Get accurate house price predictions instantly using our trained Linear Regression Machine Learning model.
+        </p>
+
+        <div class="hero-features">
+
+            <div>
+                <i class="fa-solid fa-shield-halved"></i> Accurate Prediction
+            </div>
+
+            <div>
+                <i class="fa-solid fa-bolt"></i> Instant Results
+            </div>
+
+            <div>
+                <i class="fa-solid fa-chart-line"></i> Data Driven
+            </div>
+
+        </div>
+
+        <a href="#prediction" class="hero-btn">
+            Get Prediction
+        </a>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img src="{{ url_for('static', filename='images/hero-house.png') }}" alt="House">
+
+        <div class="price-card">
+
+            <p>Estimated Price</p>
+
+            <h2>₹ 84,57,000</h2>
+
+            <span>AI Prediction</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FORM ================= -->
+
+<section class="prediction-section" id="prediction">
+
+    <div class="prediction-card">
+
+        <h2>
+            <i class="fa-solid fa-house-circle-check"></i> Enter Property Details
+        </h2>
+
+        <form action="/predict" method="POST">
+
+            <div class="form-grid">
+
+                <input type="number" name="area" placeholder="Area (sq.ft)" required>
+
+                <input type="number" name="bedrooms" placeholder="Bedrooms" required>
+
+                <input type="number" name="bathrooms" placeholder="Bathrooms" required>
+
+                <input type="number" name="stories" placeholder="Stories" required>
+
+                <select name="mainroad">
+                    <option value="1">Main Road - Yes</option>
+                    <option value="0">Main Road - No</option>
+                </select>
+
+                <select name="guestroom">
+                    <option value="1">Guest Room - Yes</option>
+                    <option value="0">Guest Room - No</option>
+                </select>
+
+                <select name="basement">
+                    <option value="1">Basement - Yes</option>
+                    <option value="0">Basement - No</option>
+                </select>
+
+                <select name="hotwaterheating">
+                    <option value="1">Hot Water Heating - Yes</option>
+                    <option value="0">Hot Water Heating - No</option>
+                </select>
+
+                <select name="airconditioning">
+                    <option value="1">Air Conditioning - Yes</option>
+                    <option value="0">Air Conditioning - No</option>
+                </select>
+
+                <input type="number" name="parking" placeholder="Parking" required>
+
+                <select name="prefarea">
+                    <option value="1">Preferred Area - Yes</option>
+                    <option value="0">Preferred Area - No</option>
+                </select>
+
+                <select name="furnishingstatus">
+                    <option value="2">Furnished</option>
+                    <option value="1">Semi-Furnished</option>
+                    <option value="0">Unfurnished</option>
+                </select>
+
+            </div>
+
+            <button class="predict-btn" type="submit">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                Predict Price
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+{% endblock %}

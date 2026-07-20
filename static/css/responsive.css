@@ -1,0 +1,63 @@
+@media(max-width:900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-text {
+        width: 90%;
+        margin-bottom: 40px;
+    }
+    .hero-image img {
+        width: 90%;
+    }
+    .navbar {
+        padding: 20px;
+        flex-direction: column;
+    }
+    .navbar ul {
+        margin-top: 20px;
+    }
+    .form-container {
+        width: 95%;
+    }
+    form {
+        grid-template-columns: 1fr;
+    }
+    .predict-btn {
+        grid-column: span 1;
+    }
+}
+
+@media(max-width:1100px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-left,
+    .hero-right {
+        width: 100%;
+    }
+    .hero-right img {
+        width: 450px;
+        margin-top: 40px;
+    }
+    .form-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width:700px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero h1 {
+        font-size: 46px;
+    }
+    .hero-features {
+        flex-direction: column;
+        align-items: center;
+    }
+    .price-card {
+        display: none;
+    }
+}
